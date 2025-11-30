@@ -1,0 +1,8 @@
+# OrbitQL Configuration
+database:
+  host: localhost
+  port: 5432
+  database: orbitql_dev
+  user: postgres
+  password: postgres
+  sslmode: disable
